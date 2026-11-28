@@ -2,7 +2,12 @@
 
 > Document de référence du projet. À lire en premier dans toute nouvelle conversation
 > (Claude, Claude Code, Codex). À mettre à jour à chaque décision importante.
-> Dernière mise à jour : 2026-11-11.
+> Dernière mise à jour : 2026-11-28.
+>
+> **⏸ PROJET EN VEILLE depuis le 2026-11-28.** Workflow MiniBench désactivé (plus aucune
+> exécution automatique). Pour reprendre : onglet Actions → « Forecast on new Minibench
+> questions » → Enable workflow, puis vérifier pourquoi le bot ne trouvait plus de question
+> depuis le 19/11 (voir journal).
 
 ## 1. Objectif et cadre
 
@@ -118,6 +123,11 @@ surtout de la mécanique de marché, absente de Metaculus).
 - 2026-11-11 : budget du bot porté à ~200 € ; base = fork de nostreambot plutôt que le bot modèle
   de Metaculus ; saison d'automne non jouée ; MiniBench seul en automatique ; AskNews indisponible
   jusqu'au 1er janvier (confirmé sur leur Discord).
+- 2026-11-28 : **projet mis en veille** par Baptiste ; workflow MiniBench désactivé.
+  Bilan de la période 12/11 → 28/11 (107 exécutions planifiées) : ~10,3 $ dépensés pour
+  26 questions, tout entre le 15 et le 19/11 ; ensuite 0 $ et 0 question pendant 9 jours
+  (cause non investiguée : fin de manche ou changement d'identifiant de la manche suivante ?) ;
+  3 exécutions en échec les 16-18/11. Clé OpenRouter : 12,36 $ utilisés sur 25 $.
 
 ## Sources principales
 
